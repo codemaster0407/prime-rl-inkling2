@@ -3,13 +3,15 @@
 # System tools (not installable by uv), once per machine: bash scripts/scope_rlvr/install_system_deps.sh
 #   (poppler-utils + tesseract-ocr; the taskset refuses to load without them).
 #
-# NOT RUN YET. Open before a real run:
-#   - Model/LoRA: which rollout approach (merge + attention-only LoRA / HF generate / re-merge every N steps) is
-#     undecided; there is no Inkling 2 Mini recipe yet. Model settings below follow recipes/inkling-2-small/rl.toml.
-#   - Compute: add a [deployment] / [inference.vllm] layout for the 4x H200 machine.
-#   - Difficulty filter: run scripts/scope_rlvr/sweep_pass_rate.py first and uncomment ids_file below.
+# Smoke-tested 2026-12-01 (5 steps, 2x H200) with the two overlays below; see RUNPOD_SUMMARY.md.
+#   - Model: the Scope SFT adapter merged into the BF16 base (tools/merge_lora_into_inkling2_bf16.py). Full fine-tune:
+#     prime-rl's Inkling2 vLLM plugin cannot serve LoRA adapters.
+#   - Compute: gpu/2xh200.toml (1 trainer + 1 inference GPU, Sign-SGD, full CPU offload).
+#   - Answer schema: schema/<app>.rl.toml constrains the EVAL sources only; prime-rl rejects structured outputs on
+#     train sources (the trainer cannot replay a grammar mask), so train rollouts are free-form.
+#   - Difficulty filter: ids_file below, from scripts/scope_rlvr/sweep_pass_rate.py (schema on).
 #
-#   uv run rl @ dev/examples/scope-rlvr/rl.toml
+#   uv run rl @ dev/examples/scope-rlvr/rl.toml @ dev/examples/scope-rlvr/schema/ag-intake-classifier.rl.toml @ dev/examples/scope-rlvr/gpu/2xh200.toml
 
 mode = "rl"
 max_steps = 100
@@ -18,7 +20,7 @@ seq_len = 8192
 
 [model]
 # The Scope SFT adapter merged into the base (as served for the held-out evals).
-name = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+name = "/workspace/models/Inkling-2-Mini-scope-bf16"
 
 [monitors.wandb]
 project = "scope-rlvr"
@@ -43,7 +45,7 @@ curriculum = { gates = { zero_advantage = { type = "advantage_range" } } }
 env.taskset.id = "scope-rlvr"
 env.taskset.app = "ag-intake-classifier"
 env.taskset.split = "train"
-# env.taskset.ids_file = "sweeps/ag-intake-classifier/keep.json"   # cases with 0 < pass rate < 1
+env.taskset.ids_file = "sweeps/ag-intake-classifier/keep.json"   # cases with 0 < pass rate < 1
 # env.taskset.task.workspace = "/workspace"                        # where the bundle lives (default /workspace)
 # Reward weights (defaults shown). failure_reward must stay below the lowest valid reward.
 env.taskset.task.weights.pass_bonus = 0.5

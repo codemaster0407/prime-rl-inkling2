@@ -23,8 +23,7 @@ import os
 from collections import defaultdict
 from pathlib import Path
 
-from scope_rlvr import prompts
-from scope_rlvr import system_deps
+from scope_rlvr import prompts, system_deps
 from scope_rlvr.apps import DEFAULT_WORKSPACE, Paths, load_app
 from scope_rlvr.reward import RewardWeights, evaluate_reply
 from scope_rlvr.splits import case_ids
@@ -49,9 +48,18 @@ async def main() -> None:
     ap.add_argument("--workspace", default=DEFAULT_WORKSPACE)
     ap.add_argument("--base-url", default=os.environ.get("VLLM_URL", "http://localhost:8000/v1"))
     ap.add_argument("--model", default=os.environ.get("SERVED_MODEL", "Inkling-2-Mini"))
-    ap.add_argument("--key-file", default=None, help="default: <workspace>/inkling_bundle/inkling_vllm_bundle/vllm_api_key.txt")
+    ap.add_argument(
+        "--key-file", default=None, help="default: <workspace>/inkling_bundle/inkling_vllm_bundle/vllm_api_key.txt"
+    )
     ap.add_argument("--out", type=Path)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument(
+        "--schema",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="decode under the app's answer schema (structured_outputs), as the held-out runs and the RL overlays "
+        "do (default: on). --no-schema measures free-form output.",
+    )
     a = ap.parse_args()
     system_deps.check()
 
@@ -70,7 +78,9 @@ async def main() -> None:
     from openai import AsyncOpenAI
 
     key_file = Path(a.key_file or paths.workspace / "inkling_bundle/inkling_vllm_bundle/vllm_api_key.txt")
-    client = AsyncOpenAI(base_url=a.base_url, api_key=key_file.read_text().strip(), timeout=900)
+    client = AsyncOpenAI(
+        base_url=a.base_url, api_key=key_file.read_text().strip() or "EMPTY", timeout=900
+    )  # empty: keyless server
     w = RewardWeights()
     a.out.mkdir(parents=True, exist_ok=True)
     samples_path = a.out / "samples.jsonl"
@@ -82,6 +92,12 @@ async def main() -> None:
     print(f"{a.app}: {len(ids)} cases x {a.n} samples, {len(jobs)} to run")
     sem = asyncio.Semaphore(a.concurrency)
     lock = asyncio.Lock()
+    extra_body = {"chat_template_kwargs": {"reasoning_effort": "none"}}
+    if a.schema:
+        from scope_rlvr.schema import structured_outputs
+
+        extra_body["structured_outputs"] = structured_outputs(app)
+    print(f"schema-constrained decoding: {'on' if a.schema else 'off'}")
 
     async def one(cid: str, k: int) -> None:
         async with sem:
@@ -90,12 +106,21 @@ async def main() -> None:
                 messages=build_messages(app, paths, cid),
                 temperature=a.temperature,
                 max_tokens=a.max_tokens,
-                extra_body={"chat_template_kwargs": {"reasoning_effort": "none"}},
+                extra_body=extra_body,
             )
         choice = resp.choices[0]
         r = evaluate_reply(app, cid, choice.message.content, choice.finish_reason == "length", w)
-        rec = {"case": cid, "k": k, "reward": r.reward, "pass": r.passed, "score": r.score, "critical": r.critical,
-               "failure": r.failure, "error": r.error, "completion_tokens": resp.usage.completion_tokens}
+        rec = {
+            "case": cid,
+            "k": k,
+            "reward": r.reward,
+            "pass": r.passed,
+            "score": r.score,
+            "critical": r.critical,
+            "failure": r.failure,
+            "error": r.error,
+            "completion_tokens": resp.usage.completion_tokens,
+        }
         async with lock:
             with samples_path.open("a") as f:
                 f.write(json.dumps(rec) + "\n")
@@ -108,11 +133,18 @@ async def main() -> None:
         by_case[rec["case"]].append(rec)
     rate = {c: sum(r["pass"] for r in v) / len(v) for c, v in sorted(by_case.items())}
     keep = [c for c, p in rate.items() if 0 < p < 1]
-    fail_rate = sum(r["failure"] is not None for v in by_case.values() for r in v) / max(1, sum(map(len, by_case.values())))
-    (a.out / "keep.json").write_text(json.dumps({"app": a.app, "split": a.split, "n": a.n, "keep": keep,
-                                                 "pass_rate": rate}, indent=1))
-    print(f"always pass {sum(p == 1 for p in rate.values())}, always fail {sum(p == 0 for p in rate.values())}, "
-          f"mixed (kept) {len(keep)} / {len(rate)}; failed-run rate {fail_rate:.1%} -> {a.out / 'keep.json'}")
+    fail_rate = sum(r["failure"] is not None for v in by_case.values() for r in v) / max(
+        1, sum(map(len, by_case.values()))
+    )
+    (a.out / "keep.json").write_text(
+        json.dumps(
+            {"app": a.app, "split": a.split, "n": a.n, "schema": a.schema, "keep": keep, "pass_rate": rate}, indent=1
+        )
+    )
+    print(
+        f"always pass {sum(p == 1 for p in rate.values())}, always fail {sum(p == 0 for p in rate.values())}, "
+        f"mixed (kept) {len(keep)} / {len(rate)}; failed-run rate {fail_rate:.1%} -> {a.out / 'keep.json'}"
+    )
 
 
 if __name__ == "__main__":

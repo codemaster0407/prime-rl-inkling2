@@ -1,0 +1,39 @@
+# Compute overlay for rl.toml on one node with 2x H200: 1 trainer GPU + 1 inference GPU, BF16 Inkling 2 Mini.
+#
+#   uv run rl @ dev/examples/scope-rlvr/rl.toml @ dev/examples/scope-rlvr/schema/ag-intake-classifier.rl.toml @ dev/examples/scope-rlvr/gpu/2xh200.toml
+#
+# Full fine-tune, not LoRA: prime-rl's Inkling2 vLLM plugin (src/prime_rl/inference/vllm/models/inkling2) does not
+# implement SupportsLoRA, and LoRA runs ship only the adapter to inference.
+# Memory: the BF16 model is 52.8 GB (~26B params). Full offload keeps the FP32 masters and accumulated gradients in
+# CPU RAM (~210 GB) and leaves only the BF16 weights + activations on the trainer GPU. Sign-SGD keeps no optimizer
+# state (AdamW would add ~210 GB of moments). Same optimizer/offload as recipes/inkling-2-small (tested in #4551).
+# Not run end to end yet: if the trainer GPU runs out of memory, lower orchestrator.batch_size or seq_len.
+
+[deployment]
+num_train_gpus = 1
+num_infer_gpus = 1
+
+[trainer.model]
+offload = "full"
+# Activation offloading stays on (the default), unlike recipes/inkling-2-small, which turns it off because compiled
+# flex attention hit a saved-tensor tracker assertion there. Without it the first real step ran out of memory
+# (2026-12-01 smoke test: warm-up peak 119.2 GiB on random tokens, then OOM in backward at 136.7 GiB allocated:
+# real routing is less balanced than the warm-up's).
+
+[trainer.env_vars]
+PYTORCH_CUDA_ALLOC_CONF = "expandable_segments:True"
+
+# Full offload supports only AdamW and Sign-SGD, and disables gradient clipping.
+[trainer.optim]
+type = "sign_sgd"
+lr = 1e-6
+weight_decay = 0.01
+
+[trainer.data]
+# The trainer compiles flex attention for static shapes: pad every micro batch to seq_len.
+pad_to_seq_len = true
+
+[inference.vllm]
+tensor_parallel_size = 1
+# rl.toml seq_len is 8192 (prompt + completion).
+max_model_len = 8192
