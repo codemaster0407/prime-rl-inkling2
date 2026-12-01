@@ -24,6 +24,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from scope_rlvr import prompts
+from scope_rlvr import system_deps
 from scope_rlvr.apps import DEFAULT_WORKSPACE, Paths, load_app
 from scope_rlvr.reward import RewardWeights, evaluate_reply
 from scope_rlvr.splits import case_ids
@@ -52,6 +53,7 @@ async def main() -> None:
     ap.add_argument("--out", type=Path)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    system_deps.check()
 
     paths = Paths(Path(a.workspace))
     app = load_app(a.app, str(paths.apps_root))

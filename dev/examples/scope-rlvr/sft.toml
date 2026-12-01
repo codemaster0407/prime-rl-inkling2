@@ -1,0 +1,69 @@
+# SFT on the Scope-a-thon teacher transcripts with prime-rl. NOT RUN YET.
+# The Scope adapter you have was trained with the workspace notebook (scope_train/), not with this file; use this
+# only to redo SFT inside prime-rl. Same rows as the notebook (scope_sft/data_inkling_narrated: multi-turn transcripts
+# with tool calls), converted once so the loader can read them (tools/arguments as JSON strings):
+#   python scripts/scope_rlvr/make_sft_dataset.py      # -> /workspace/scope_rl/sft_prime/{train,validation}.jsonl
+#
+#   uv run sft @ dev/examples/scope-rlvr/sft.toml --dry-run      # check the config first
+#   uv run sft @ dev/examples/scope-rlvr/sft.toml
+
+mode = "sft"
+max_steps = 200
+
+[ckpt] # Checkpoint at the end of training
+
+[model]
+name = "thinkingmachines/Inkling-2-Mini"
+
+[model.lora]
+# Same rank/alpha as the notebook run (r16 / a32).
+rank = 16
+alpha = 32
+
+[renderer]
+name = "inkling-2"
+reasoning_effort = "none"
+
+[data]
+# Longest Scope rows are ~10.7k tokens (scope_sft/data_inkling/format.json).
+seq_len = 12288
+batch_size = 16
+
+[[data.source]]
+name = "scope-narrated"
+# A local folder: datasets.load_dataset reads train.jsonl / validation.jsonl as splits "train" / "validation".
+dataset = "/workspace/scope_rl/sft_prime"
+split = "train"
+
+[optim]
+lr = 1e-4
+
+[val]
+interval = 50
+
+[[val.data.source]]
+name = "scope-narrated-val"
+dataset = "/workspace/scope_rl/sft_prime"
+split = "validation"
+
+# Online eval with the RL environment: the no-tools score of the model being trained, on dev cases.
+[eval]
+interval = 50
+
+[eval.sampling]
+temperature = 0.0
+max_completion_tokens = 2048
+
+[[eval.source]]
+name = "ag-intake-classifier-dev"
+env.taskset.id = "scope-rlvr"
+env.taskset.app = "ag-intake-classifier"
+env.taskset.split = "dev"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+[inference]
+
+[deployment]
+num_train_gpus = 2
+num_infer_gpus = 2

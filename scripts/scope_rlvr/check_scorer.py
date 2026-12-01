@@ -21,6 +21,7 @@ import json
 import sys
 from pathlib import Path
 
+from scope_rlvr import system_deps
 from scope_rlvr.apps import DEFAULT_WORKSPACE, Paths, load_app
 from scope_rlvr.reward import RECALL_ONLY_EVIDENCE, RewardWeights, evaluate_reply
 from scope_rlvr.splits import case_ids
@@ -31,6 +32,7 @@ def main() -> int:
     ap.add_argument("--app", required=True)
     ap.add_argument("--workspace", default=DEFAULT_WORKSPACE)
     a = ap.parse_args()
+    system_deps.check()
     paths = Paths(Path(a.workspace))
     app = load_app(a.app, str(paths.apps_root))
     w = RewardWeights()

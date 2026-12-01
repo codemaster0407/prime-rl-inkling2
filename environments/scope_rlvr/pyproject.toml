@@ -1,7 +1,7 @@
 [project]
 name = "scope-rlvr"
 version = "0.1.0"
-description = "scope-rlvr — single-turn RLVR on the Scope-a-thon healthcare apps, scored by each app's own finalize() + evaluate.score()."
+description = "scope-rlvr — single-turn RLVR on the Scope-a-thon healthcare apps, scored by each app's own finalize() + evaluate.score(). System deps (not uv): run scripts/scope_rlvr/install_system_deps.sh (poppler-utils, tesseract-ocr)."
 requires-python = ">=3.11"
 # The apps' own code (schema, finalize, evaluate) is imported in-process; their agent.py and documents.py import
 # openai-agents at module level, so it must be installed even though no agent runs here.

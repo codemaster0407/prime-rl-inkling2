@@ -1,0 +1,39 @@
+# Evaluate a model on one Scope-a-thon app against a local inference server (single-turn, no tools).
+# Start the server first, in another terminal:
+#   uv run inference --vllm.model /workspace/models/Inkling-2-Mini-scope-narrated-v1
+# then:
+#   uv run eval @ dev/examples/scope-rlvr/eval.toml
+# Override the model with -m to evaluate another checkpoint (it must be the model the server serves).
+
+mode = "eval"
+model = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+# One greedy answer per case (the held-out numbers are greedy). Use group_size = 8 + temperature 1 for a pass@k view.
+group_size = 1
+
+[client]
+base_url = "http://localhost:8000/v1"
+
+[sampling]
+temperature = 0.0
+max_completion_tokens = 2048
+# The Scope adapter was trained with thinking off; Inkling's chat template defaults to "high".
+extra_body = { chat_template_kwargs = { reasoning_effort = "none" } }
+
+# Dev: climb cases the SFT adapter never trained on.
+[[source]]
+name = "ag-intake-classifier-dev"
+env.taskset.id = "scope-rlvr"
+env.taskset.app = "ag-intake-classifier"
+env.taskset.split = "dev"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+# Held-out: the final test.
+[[source]]
+name = "ag-intake-classifier-holdout"
+env.taskset.id = "scope-rlvr"
+env.taskset.app = "ag-intake-classifier"
+env.taskset.split = "holdout"
+env.taskset.allow_holdout = true
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"

@@ -1,5 +1,7 @@
 # GRPO on one Scope-a-thon app (single-turn, no tools; the case documents are in the prompt).
 # Environment: environments/scope_rlvr (install once: uv pip install -e environments/scope_rlvr).
+# System tools (not installable by uv), once per machine: bash scripts/scope_rlvr/install_system_deps.sh
+#   (poppler-utils + tesseract-ocr; the taskset refuses to load without them).
 #
 # NOT RUN YET. Open before a real run:
 #   - Model/LoRA: which rollout approach (merge + attention-only LoRA / HF generate / re-merge every N steps) is

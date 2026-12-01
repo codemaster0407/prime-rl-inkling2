@@ -21,7 +21,7 @@ from typing import Literal
 
 import verifiers.v1 as vf
 
-from scope_rlvr import prompts
+from scope_rlvr import prompts, system_deps
 from scope_rlvr.apps import DEFAULT_WORKSPACE, Paths, load_app
 from scope_rlvr.reward import RewardWeights, evaluate_reply
 from scope_rlvr.splits import EXCLUDED_APPS, SATURATED_APPS, case_ids
@@ -46,6 +46,8 @@ class ScopeTasksetConfig(vf.TasksetConfig):
     """Must be true to load split = "holdout". Use it only in [[orchestrator.eval.source]]."""
     allow_saturated: bool = False
     """Allow apps already at 100% on holdout (their groups are nearly all-pass: no learning signal)."""
+    skip_system_check: bool = False
+    """Skip the check for pdftotext/pdfinfo/pdftoppm/tesseract (see scripts/scope_rlvr/install_system_deps.sh)."""
     task: ScopeTaskConfig = ScopeTaskConfig()
 
 
@@ -75,6 +77,8 @@ class ScopeTask(vf.Task[ScopeTaskData, vf.State, ScopeTaskConfig]):
 class ScopeTaskset(vf.Taskset[ScopeTask, ScopeTasksetConfig]):
     def load(self) -> list[ScopeTask]:
         c = self.config
+        if not c.skip_system_check:
+            system_deps.check()
         c.task.weights.check()
         if c.app in EXCLUDED_APPS:
             raise ValueError(f"{c.app} is excluded: {EXCLUDED_APPS[c.app]}")
