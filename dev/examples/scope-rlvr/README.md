@@ -37,7 +37,8 @@ user:   "Case AG-07. Read the faxed request ..., and return the structured answe
         === DOCUMENT: document_1.pdf (pages=1) ===
         L1.1  ...fax text with line ids...
 model:  {"request_type": "Grievance – other", "received": "...", "evidence_cites": [...], ...}
-reward: score + 0.5*pass - 1.0*critical (- small penalties), or -1.5 if the reply is broken
+reward: raw = score + 0.5*pass - 1.0*critical (- small penalties), or -1.5 if the reply is broken;
+        then scaled to 0-1: (raw + 1.5) / 3, so broken = 0 and a perfect pass = 1
 ```
 
 To see a full prompt without a GPU:

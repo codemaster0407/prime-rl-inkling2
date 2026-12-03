@@ -1,7 +1,7 @@
 """Fail fast when the system tools the apps call are missing.
 
 Without them nothing errors at startup: every rollout of the PDF/OCR apps would just score as a failed run
-(harness_error, reward = failure_reward) and the run would train on that. uv cannot install them (they are not Python
+(harness_error, reward 0) and the run would train on that. uv cannot install them (they are not Python
 packages), so they come from apt/brew via scripts/scope_rlvr/install_system_deps.sh.
 """
 

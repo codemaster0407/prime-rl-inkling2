@@ -33,7 +33,7 @@ group_size = 8
 
 [orchestrator.train.sampling]
 temperature = 1.0
-# A truncated reply is a failed run (reward = failure_reward), so leave room.
+# A truncated reply is a failed run (reward 0), so leave room.
 max_completion_tokens = 2048
 
 [[orchestrator.train.source]]
@@ -45,7 +45,8 @@ env.taskset.app = "ag-intake-classifier"
 env.taskset.split = "train"
 # env.taskset.ids_file = "sweeps/ag-intake-classifier/keep.json"   # cases with 0 < pass rate < 1
 # env.taskset.task.workspace = "/workspace"                        # where the bundle lives (default /workspace)
-# Reward weights (defaults shown). failure_reward must stay below the lowest valid reward.
+# Reward weights (defaults shown), in raw units. failure_reward must stay below the lowest valid raw reward.
+# The trainer sees the raw reward scaled to 0-1: (raw - failure_reward) / (1 + pass_bonus - failure_reward).
 env.taskset.task.weights.pass_bonus = 0.5
 env.taskset.task.weights.critical_penalty = 1.0
 env.taskset.task.weights.extra_cite_free = 4

@@ -1,8 +1,14 @@
 # SFT on the Scope-a-thon teacher transcripts with prime-rl. NOT RUN YET.
-# The Scope adapter you have was trained with the workspace notebook (scope_train/), not with this file; use this
-# only to redo SFT inside prime-rl. Same rows as the notebook (scope_sft/data_inkling_narrated: multi-turn transcripts
-# with tool calls), converted once so the loader can read them (tools/arguments as JSON strings):
+# The Scope adapter you have was trained with the workspace notebook (scope_train/, Unsloth 4-bit), not with this
+# file; use this only to redo SFT inside prime-rl.
+#
+# DATA: /workspace/scope_sft/data_inkling_narrated, the folder the notebook run used (1,328 train + 119 val rows:
+# multi-turn transcripts with tool calls). The loader cannot open that folder itself (datasets.load_dataset fails on
+# it: the 27 apps' tool schemas and tool-call arguments have different shapes, and format.json / heldout_ids.json sit
+# beside the rows). So the sources below point at a converted copy of the same rows, with tools and arguments
+# written as JSON strings and val.jsonl renamed validation.jsonl. Re-run this whenever data_inkling_narrated changes:
 #   python scripts/scope_rlvr/make_sft_dataset.py      # -> /workspace/scope_rl/sft_prime/{train,validation}.jsonl
+# Not included: the 136 medical-coding rows the notebook replayed (outputs_narrated/data_inkling).
 #
 #   uv run sft @ dev/examples/scope-rlvr/sft.toml --dry-run      # check the config first
 #   uv run sft @ dev/examples/scope-rlvr/sft.toml
@@ -25,13 +31,15 @@ name = "inkling-2"
 reasoning_effort = "none"
 
 [data]
-# Longest Scope rows are ~10.7k tokens (scope_sft/data_inkling/format.json).
-seq_len = 12288
+# Longest row is 17,657 tokens (records-request-packet; scope_sft/data_inkling_narrated/format.json). Every other
+# app is under 12,288. A row longer than seq_len is cut and loses its final answer.
+seq_len = 18432
 batch_size = 16
 
 [[data.source]]
 name = "scope-narrated"
-# A local folder: datasets.load_dataset reads train.jsonl / validation.jsonl as splits "train" / "validation".
+# scope_sft/data_inkling_narrated/train.jsonl, converted (see DATA above). A local folder: datasets.load_dataset
+# reads train.jsonl / validation.jsonl as splits "train" / "validation".
 dataset = "/workspace/scope_rl/sft_prime"
 split = "train"
 
@@ -43,6 +51,7 @@ interval = 50
 
 [[val.data.source]]
 name = "scope-narrated-val"
+# scope_sft/data_inkling_narrated/val.jsonl, converted.
 dataset = "/workspace/scope_rl/sft_prime"
 split = "validation"
 

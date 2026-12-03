@@ -1,12 +1,19 @@
 """Reward for one reply: parse JSON -> the app's OutputModel -> the app's finalize() -> the app's evaluate.score().
 
   failed run (truncated, no JSON, wrong schema, citation of a line that does not exist, other harness error)
-      reward = failure_reward
+      raw = failure_reward
   otherwise
-      reward = score + pass_bonus * pass - critical_penalty * critical - extra-citation penalty - length penalty
+      raw = score + pass_bonus * pass - critical_penalty * critical - extra-citation penalty - length penalty
 
-failure_reward must be BELOW every reward a valid answer can get. If it were 0, a valid answer with a critical error
-(score - 1.0 < 0) would earn less than broken JSON, and the policy would learn to break its JSON when unsure.
+  reward = (raw - failure_reward) / (1 + pass_bonus - failure_reward)      in [0, 1]
+
+failure_reward must be BELOW every raw reward a valid answer can get. If it were 0, a valid answer with a critical
+error (score - 1.0 < 0) would earn less than broken JSON, and the policy would learn to break its JSON when unsure.
+
+The scaling is a fixed straight line set by the weights (lowest possible raw value -> 0, highest -> 1), not fitted
+to data: the same answer always gets the same reward, the order of answers is unchanged, and every gap between two
+answers shrinks by the same factor. With the defaults: failed 0, critical error with score 0 about 0.17, score 0
+without a critical error 0.5, perfect pass 1.
 
 Pure functions with no verifiers import, so scripts (check_scorer.py, sweep_pass_rate.py) use the same code.
 """
@@ -41,6 +48,15 @@ class RewardWeights(BaseModel):
     length_soft_chars: int = 6000
     failure_reward: float = -1.5
 
+    def bounds(self) -> tuple[float, float]:
+        """The lowest and highest raw reward: a failed run, and a passing answer with score 1 and no penalties."""
+        return self.failure_reward, 1.0 + self.pass_bonus
+
+    def scale(self, raw: float) -> float:
+        """Raw reward -> [0, 1]. Clamped in case an app's scorer returns a score outside 0-1."""
+        lo, hi = self.bounds()
+        return min(1.0, max(0.0, (raw - lo) / (hi - lo)))
+
     def check(self) -> None:
         lowest_valid = -self.critical_penalty - self.extra_cite_penalty - self.length_penalty
         if self.failure_reward >= lowest_valid:
@@ -52,7 +68,10 @@ class RewardWeights(BaseModel):
 @dataclass
 class Result:
     reward: float
+    """Scaled to [0, 1]: what the trainer sees."""
     failure: str | None
+    raw_reward: float = 0.0
+    """Before scaling (failure_reward for a failed run)."""
     score: float = 0.0
     passed: bool = False
     critical: bool = False
@@ -66,6 +85,7 @@ class Result:
     def metrics(self) -> dict[str, float]:
         """Flat floats for trace metrics: averaged by the orchestrator into rates / per-field accuracy."""
         m = {
+            "raw_reward": self.raw_reward,
             "score": self.score,
             "pass": float(self.passed),
             "critical": float(self.critical),
@@ -131,7 +151,7 @@ def unmatched_cites(app: App, pred: dict, gold: dict) -> int:
 
 def evaluate_reply(app: App, case_id: str, reply: str | None, truncated: bool, w: RewardWeights) -> Result:
     chars = len(reply or "")
-    fail = Result(reward=w.failure_reward, failure=None, reply_chars=chars)
+    fail = Result(reward=w.scale(w.failure_reward), failure=None, raw_reward=w.failure_reward, reply_chars=chars)
     if truncated:
         fail.failure = "truncated"
         return fail
@@ -157,7 +177,7 @@ def evaluate_reply(app: App, case_id: str, reply: str | None, truncated: bool, w
     extra_pen = w.extra_cite_penalty * min(1.0, max(0, extra - free) / free)
     over = max(0, chars - w.length_soft_chars) / max(1, w.length_soft_chars)
     length_pen = w.length_penalty * min(1.0, over)
-    reward = (
+    raw = (
         s["score"]
         + w.pass_bonus * bool(s["pass"])
         - w.critical_penalty * bool(s["critical"])
@@ -165,8 +185,9 @@ def evaluate_reply(app: App, case_id: str, reply: str | None, truncated: bool, w
         - length_pen
     )
     return Result(
-        reward=reward,
+        reward=w.scale(raw),
         failure=None,
+        raw_reward=raw,
         score=s["score"],
         passed=bool(s["pass"]),
         critical=bool(s["critical"]),

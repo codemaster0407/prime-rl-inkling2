@@ -23,6 +23,12 @@ from pathlib import Path
 DEFAULT_WORKSPACE = os.environ.get("SCOPE_WORKSPACE", "/workspace")
 
 
+EXCLUDED_APPS = {"pos-rate-mismatch": "its answer key is wrong"}
+# Apps already at 100% strict pass on holdout: little to learn, the groups would be all-pass.
+SATURATED_APPS = {"claim-validation", "hitl-guardian", "primary-dx-check", "timely-filing"}
+
+
+
 @dataclass(frozen=True)
 class Paths:
     workspace: Path
@@ -53,9 +59,14 @@ class Paths:
     def bundles_for(self, split: str) -> Path:
         return self.holdout_bundles if split == "holdout" else self.climb_bundles
 
-
 class App:
     def __init__(self, name: str, apps_root: Path):
+
+
+        '''
+        apps_root : Path = Path("/workspace/drive_download3/extracted/scope-a-thon-sft-gpt61sol/apps")
+        '''
+
         self.name = name
         self.dir = apps_root / name
         if not self.dir.is_dir():
@@ -69,8 +80,11 @@ class App:
 
         agent, data = mod("agent"), mod("data")
         self.evaluate = mod("evaluate")
+
+
         self.instructions: str = agent.INSTRUCTIONS
         self.user_prompt = agent.user_prompt
+
         self.output_model = mod("schema").OutputModel
         self.finalize = mod("finalize").finalize
         self.cases = data.load_cases(self.dir / "data")

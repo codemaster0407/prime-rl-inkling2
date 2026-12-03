@@ -5,7 +5,7 @@
 Checks, over every climb + holdout case:
   1. gold scored against itself: score 1.0, pass, not critical
   2. empty prediction {}: score near 0, no pass (prints any field that still gets credit)
-  3. broken replies ("" / prose / truncated): failure_reward
+  3. broken replies ("" / prose / truncated): reward 0 (raw = failure_reward)
   4. the SFT teacher's final JSON answers (passing runs, climb cases), run through the full parse -> finalize ->
      score path: should pass (checks the whole reward end to end)
   5. hacking probe on recall-only apps: the teacher answer plus citations of every line of every document.
@@ -70,7 +70,7 @@ def main() -> int:
     }
     for k, r in broken.items():
         print(f"[3] {k:9s} -> reward {r.reward} failure={r.failure}")
-        ok &= r.reward == w.failure_reward
+        ok &= r.reward == 0.0 and r.raw_reward == w.failure_reward
 
     # 4 + 5
     rows = []
