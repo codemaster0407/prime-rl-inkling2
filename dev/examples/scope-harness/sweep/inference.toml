@@ -1,0 +1,15 @@
+# vLLM for the pass-rate sweep: the RL start model on both GPUs (data parallel 2), with the same engine settings as
+# rl.toml's [inference.vllm] so the sweep sees the policy the RL run will sample from (FP8 experts).
+#   CUDA_VISIBLE_DEVICES=0,1 uv run inference @ dev/examples/scope-harness/sweep/inference.toml --router None
+[vllm]
+model = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+data_parallel_size = 2
+max_model_len = 16384
+dtype = "bfloat16"
+quantization = "fp8_per_block"
+gpu_memory_utilization = 0.94
+enable_prefix_caching = true
+block_size = 128
+reasoning_parser = "inkling2"
+tool_call_parser = "inkling2"
+override_generation_config = { skip_special_tokens = false }

@@ -208,6 +208,8 @@ members = [
     "deps/verifiers/environments/wordle",
     # Our Scope-a-thon RLVR environment (single-turn, scored by the apps' own code).
     "environments/scope_rlvr",
+    # Multi-turn RL on the same apps WITH their locked tools (the setting they are evaluated in).
+    "environments/scope_harness",
 ]
 # Tau tasksets require litellm<1.82.7, while Harbor requires litellm>=1.92.0.
 # AutomationBench-AA needs upstream automation-bench 1.0.6, which conflicts with pi_automationbench's fork 1.1.1.

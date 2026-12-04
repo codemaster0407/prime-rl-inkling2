@@ -106,6 +106,9 @@ class LoRAConfig(BaseConfig):
     ]
     """Module names or regex patterns to apply LoRA to. Simple names (e.g. ``q_proj``) match any component in the module path; regex patterns match anywhere in the name. Names unknown to the current model are silently ignored, so defaults cover multiple architectures. NemotronH note: ``experts`` matches the ReLU² grouped experts; ``fc1_latent_proj``/``fc2_latent_proj`` adapt the latent projections. Add ``in_proj``/``out_proj`` to also LoRA Mamba."""
 
+    merge_for_broadcast: bool = False
+    """Send the inference engines full weights with the adapter merged in (W + alpha / rank * B A, stochastically rounded to BF16), over the NCCL weight broadcast, instead of a PEFT adapter they load with vLLM LoRA. For models whose vLLM implementation has no LoRA support. Each broadcast moves the full model, as without LoRA; the trainer still trains only the adapter."""
+
 
 class DebugModelConfig(BaseConfig):
     num_layers: int | None = None
@@ -912,10 +915,18 @@ class TrainerConfig(BaseTrainerConfig):
 
     @model_validator(mode="after")
     def validate_lora_broadcast(self):
-        if self.model.lora is not None and self.weight_broadcast.type in ("nccl", "modelexpress"):
+        lora = self.model.lora
+        if lora is None:
+            return self
+        # The rl entrypoint sets the shared broadcast after this validator runs (and requires NCCL there), so only
+        # reject a transport that cannot carry merged weights.
+        if lora.merge_for_broadcast and self.weight_broadcast.type == "modelexpress":
+            raise ValueError("model.lora.merge_for_broadcast sends merged weights over NCCL, not modelexpress")
+        if not lora.merge_for_broadcast and self.weight_broadcast.type in ("nccl", "modelexpress"):
             raise ValueError(
                 "LoRA requires weight_broadcast.type = 'filesystem': vLLM loads adapters only from a "
-                "PEFT-shaped directory on disk - in-memory transports have no disk artifact to load from."
+                "PEFT-shaped directory on disk - in-memory transports have no disk artifact to load from. "
+                "Or set model.lora.merge_for_broadcast = true to send merged full weights over NCCL."
             )
         return self
 

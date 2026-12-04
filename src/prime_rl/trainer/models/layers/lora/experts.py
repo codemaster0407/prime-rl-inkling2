@@ -56,8 +56,18 @@ class LoRAGroupedExperts(LoRAModule):
             for name, weight in weights.items()
         }
 
+    def _base_mm(self, x: torch.Tensor, weight: torch.Tensor, offsets: torch.Tensor) -> torch.Tensor:
+        """The frozen base product with the experts' configured grouped GEMM (``model.moe.compute``), so a
+        ``deepgemm_fp8`` run computes the base experts in FP8 as the engines' ``fp8_per_block`` does. Without this
+        the wrapper always ran BF16 and the configured compute never applied to LoRA-wrapped experts. The BF16
+        compute keeps the original call. The adapter path stays BF16."""
+        gemm = getattr(getattr(self.base_layer, "compute", None), "gemm", None)
+        if gemm is None or gemm is torch._grouped_mm:
+            return _grouped_mm(x, weight, offsets)
+        return gemm(x.bfloat16(), _to_local(weight).bfloat16().transpose(-2, -1), offsets)
+
     def _project(self, proj: str, x: torch.Tensor, lora_x: torch.Tensor, offsets: torch.Tensor) -> torch.Tensor:
-        base = _grouped_mm(x, getattr(self.base_layer, proj), offsets)
+        base = self._base_mm(x, getattr(self.base_layer, proj), offsets)
         lora = _grouped_mm(
             _grouped_mm(lora_x, getattr(self, f"{proj}_lora_A"), offsets), getattr(self, f"{proj}_lora_B"), offsets
         )

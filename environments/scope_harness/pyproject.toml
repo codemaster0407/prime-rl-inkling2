@@ -1,0 +1,18 @@
+[project]
+name = "scope-harness"
+version = "0.1.0"
+description = "scope-harness: multi-turn RL on the Scope-a-thon apps WITH their locked tools (the setting the apps are evaluated in). Each case's own build_tools(case) is served over MCP; the final JSON answer is scored by the app's finalize() + evaluate.score() (reward from scope-rlvr). System deps (not uv): run scripts/scope_rlvr/install_system_deps.sh (poppler-utils, tesseract-ocr)."
+requires-python = ">=3.11"
+# scope-rlvr supplies app loading, splits and the reward; openai-agents supplies the apps' FunctionTool objects, which
+# are invoked unchanged; mcp is the transport verifiers uses for task tools.
+dependencies = ["scope-rlvr", "pydantic>=2", "openai>=1.40", "openai-agents>=0.2", "mcp>=2.2"]
+
+[tool.uv.sources]
+scope-rlvr = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scope_harness"]

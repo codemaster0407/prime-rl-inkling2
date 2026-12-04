@@ -1,0 +1,47 @@
+# Evaluate a served model on the Scope-a-thon apps WITH their locked tools (multi-turn), the setting the apps are
+# scored in (workspace/scope_sft/eval/run_app.py with NARRATE=1). Environment: environments/scope_harness.
+# Start the server first, in another terminal, e.g.:
+#   uv run inference --vllm.model <model> --vllm.tool-call-parser inkling2 --vllm.reasoning-parser inkling2
+# then:
+#   uv run eval @ dev/examples/scope-harness/eval.toml
+# Smoke test: add -n 5 (first 5 cases per source).
+
+mode = "eval"
+model = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+# One greedy episode per case, as in the held-out runs.
+group_size = 1
+
+[client]
+base_url = "http://localhost:8000/v1"
+
+[sampling]
+temperature = 0.0
+# Per model turn. The app harness ran with a 16,384-token reply cap (responses_proxy.py --max-output-tokens).
+max_completion_tokens = 16384
+# The Scope adapter was trained with thinking off; Inkling's chat template defaults to "high".
+extra_body = { chat_template_kwargs = { reasoning_effort = "none" } }
+# vLLM strips special tokens per chat request by default, and its inkling2 tool parser then finds no tool call (the
+# call is left in the text, 0 tool calls, ~0.06 reward: scope-harness-smoke3, 2026-12-04). Probe-checked: with this
+# the same request returns finish=tool_calls and a parsed call.
+skip_special_tokens = false
+
+# Dev: climb cases the SFT adapter never trained on (its SFT validation rows), 100 over 23 apps.
+[[source]]
+name = "scope-harness-dev"
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "dev"
+env.taskset.workspace = "/workspace/workspace"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+# Held-out: the final test, 773 cases over 23 apps. Never a train source.
+[[source]]
+name = "scope-harness-holdout"
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "holdout"
+env.taskset.allow_holdout = true
+env.taskset.workspace = "/workspace/workspace"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"

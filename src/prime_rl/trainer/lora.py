@@ -75,6 +75,49 @@ def strip_lora_from_state_dict(state_dict: dict[str, torch.Tensor]) -> dict[str,
     return new_state_dict
 
 
+def _round_bf16_stochastic(x: torch.Tensor) -> torch.Tensor:
+    """FP32 -> BF16 with stochastic rounding: unbiased, so a delta smaller than half a BF16 step still reaches the
+    rounded weight in expectation instead of rounding away."""
+    bits = x.contiguous().view(torch.int32)
+    noise = torch.randint(0, 1 << 16, bits.shape, dtype=torch.int32, device=bits.device)
+    return ((bits + noise) & -65536).view(torch.float32).to(torch.bfloat16)
+
+
+def merge_lora_into_state_dict(state_dict: dict[str, torch.Tensor], scaling: float) -> dict[str, torch.Tensor]:
+    """Fold every adapter in `state_dict` into its base weight, in place, and drop the adapter tensors.
+
+    Covers both layouts the LoRA modules produce in `model.state_dict()`: LoRALinear (`<m>.weight` with `<m>.lora_A`
+    [r, in] and `<m>.lora_B` [out, r]) and LoRAGroupedExperts (`<m>.<proj>` [E, out, in] with `<m>.<proj>_lora_A`
+    [E, r, in] and `<m>.<proj>_lora_B` [E, out, r]). Tensors must be plain (resolve DTensors first). BF16 weights are
+    rounded stochastically. Call it on one layer's state dict at a time: each merge holds a few FP32 copies of one
+    weight.
+
+    Restored 2026-12-04 from the scope-all-lora-v1 session transcript (claude_history/02, 07): the docstring, the
+    rounding helper and the call site are verbatim; the body follows the docstring and the same math as
+    /workspace/merge_rl_adapter.py (W += scaling * B @ A, per expert for grouped experts)."""
+    for key_a in [key for key in state_dict if key.endswith("lora_A")]:
+        stem = key_a[: -len("lora_A")]
+        lora_a, lora_b = state_dict.pop(key_a), state_dict.pop(f"{stem}lora_B")
+        weight_key = f"{stem}weight"
+        if weight_key not in state_dict:
+            # Grouped experts: `<m>.<proj>_lora_A` adapts `<m>.<proj>`.
+            weight_key = stem.removesuffix("_")
+        weight = state_dict[weight_key]
+        delta = scaling * torch.matmul(lora_b.to(weight.device, torch.float32), lora_a.to(weight.device, torch.float32))
+        if delta.shape != weight.shape:
+            raise ValueError(f"LoRA delta for {weight_key} has shape {tuple(delta.shape)}, weight {tuple(weight.shape)}")
+        merged = weight.float() + delta
+        state_dict[weight_key] = (
+            _round_bf16_stochastic(merged) if weight.dtype == torch.bfloat16 else merged.to(weight.dtype)
+        )
+    return state_dict
+
+
+def lora_scaling(model: nn.Module) -> float | None:
+    """alpha / rank of the model's LoRA modules, or None for a model without LoRA (nothing to merge)."""
+    return next((m.scaling for m in model.modules() if isinstance(m, LoRAModule)), None)
+
+
 def _has_regex_metacharacters(pattern: str) -> bool:
     """Check if a pattern contains regex metacharacters."""
     regex_metachars = {".", "*", "+", "?", "^", "$", "[", "]", "{", "}", "|", "(", ")", "\\"}

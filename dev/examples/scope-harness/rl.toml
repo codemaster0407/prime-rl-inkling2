@@ -1,0 +1,179 @@
+# GRPO on the Scope-a-thon apps WITH their locked tools (multi-turn), LoRA on a frozen base whose routed experts run
+# in FP8 on both sides ("Option A"). Environment: environments/scope_harness (see README.md in this folder).
+#
+#   uv pip install -e environments/scope_rlvr -e environments/scope_harness
+#   bash scripts/scope_rlvr/install_system_deps.sh                      # poppler + tesseract
+#   uv run rl @ dev/examples/scope-harness/rl.toml --dry-run
+#   uv run rl @ dev/examples/scope-harness/rl.toml --max-steps 5 --run.name scope-harness-smoke
+#
+# What changed from the scope-all-lora-v1 run (dev/examples/scope-rlvr/rl.toml as run on 2026-12-03):
+#   - env: scope-harness (tools, multi-turn) instead of scope-rlvr (no tools, documents pasted into one prompt).
+#   - FP8 experts: vLLM quantizes the routed experts to FP8 per block when it loads the checkpoint and after every
+#     weight update ([inference.vllm] quantization), and the trainer computes the frozen base experts with the same
+#     DeepGEMM FP8 grouped GEMM ([trainer.model.moe.compute]); attention, router and the adapter stay BF16. This is
+#     the pairing of recipes/inkling-2-small/gpu/rl/h200.toml. Needs src/prime_rl/trainer/models/layers/lora/
+#     experts.py::_base_mm (2026-12-04): before it, LoRA-wrapped experts always ran BF16 and ignored moe.compute.
+#     The experts hold ~98% of the weights, so the inference GPU frees roughly half its weight memory for KV.
+#   - Still BF16 in the trainer's memory: the frozen base (FP8 is compute only in prime-rl) and the checkpoint on disk
+#     (vLLM's online fp8_per_block quantizes a BF16 checkpoint). Only the LoRA adapter is trained and saved.
+#
+# Start model: the Scope SFT adapter merged into the BF16 base, the same start checkpoint as scope-all-lora-v1. It is
+# not on this machine and the script that built it (scripts/scope_rlvr/merge_lora_bf16.py) is not in this repo.
+#
+# trainer.model.lora.merge_for_broadcast: the trainer merges the adapter into the full weights before each NCCL sync
+# (vLLM's Inkling has no LoRA support). scope-all-lora-v1 ran with it, but it was never committed; restored on
+# 2026-12-04 from that session's transcript (scope_rl_v1_deliverable/claude_history/02): trainer/lora.py
+# (merge_lora_into_state_dict, lora_scaling), transports/weights/nccl.py, configs trainer.py + rl.py. The merge body
+# was cut off in the transcript and was rewritten from its docstring; check it with the GPU smoke run (mismatch KL).
+#
+# CHECK IN THE SMOKE RUN (not run yet):
+#   1. vLLM starts with quantization fp8_per_block and reports a KV cache of at least seq_len tokens. If it can't
+#      fit, lower seq_len and max_model_len together (13056 fitted with BF16 experts). [2026-12-04: FP8 loads,
+#      weights 25.8 GiB; 16,384 needs gpu_memory_utilization 0.94 (0.93 fell 0.6 GiB short).]
+#   2. The first weight updates go through (online requantization needs free memory; lower
+#      gpu_memory_utilization if the first update runs out of memory).
+#   3. Mismatch KL between rollout and trainer logprobs stays near the BF16 run's 0.003-0.006.
+#   4. Episodes call tools: metrics turns / tool_calls > 1, fail_no_final_answer and tool_errors low.
+
+mode = "rl"
+# The pass-rate sweep kept 571 of 1,149 train cases (ids_file below); at 16 cases per step one epoch is ~36 steps.
+# 108 steps = 3 epochs: enough repeats to learn, few enough not to memorise the kept cases. Watch dev (never trained on).
+max_steps = 108
+# A multi-turn sample is the whole episode (prompt, every turn, every tool result). Teacher episodes: median 3.7k
+# tokens, p99 9.4k, max 17.7k. Inkling 2 Mini needs ~6.2 MiB of KV per token; with BF16 experts one H200 held 13,128
+# tokens at 0.955. FP8 experts should leave room for 16k (to confirm in the smoke run, check 1).
+seq_len = 16384
+
+[deployment]
+num_train_gpus = 1
+num_infer_gpus = 1
+
+[model]
+name = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+
+[monitors.wandb]
+project = "scope-harness"
+name = "all-apps-fp8"
+
+[orchestrator]
+# 8 rollouts per case x 16 cases per step.
+batch_size = 128
+
+[orchestrator.train]
+group_size = 8
+
+[orchestrator.train.sampling]
+temperature = 1.0
+# Per model turn. 3,072 covers 99.0% of the teacher's final answers; a turn cut here is a failed run.
+max_completion_tokens = 3072
+
+[[orchestrator.train.source]]
+name = "scope-harness"
+# Drop groups where every rollout got the same reward (no learning signal). The SFT model already passes ~88% in the
+# harness, so many groups are all-pass: run a pass-rate sweep and set ids_file to keep 0 < pass rate < 1.
+curriculum = { gates = { zero_advantage = { type = "advantage_range" } } }
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "train"
+env.taskset.workspace = "/workspace/workspace"
+# Pass-rate sweep (2026-12-04, dev/examples/scope-harness/sweep/: 8 rollouts per train case at this sampling on the
+# start model): keep the cases whose rewards are not all equal, the only ones GRPO can learn from. Per-case stats in
+# harness_keep.stats.json.
+env.taskset.ids_file = "/workspace/prime-rl-inkling2/dev/examples/scope-harness/sweep/harness_keep.json"
+env.taskset.task.max_turns = 16
+# Reward weights (defaults shown; eval sources use the defaults, so change both together), in raw units.
+# The trainer sees (raw - failure_reward) / (1 + pass_bonus - failure_reward), in [0, 1].
+env.taskset.task.weights.pass_bonus = 0.5
+env.taskset.task.weights.critical_penalty = 1.0
+env.taskset.task.weights.extra_cite_free = 4
+env.taskset.task.weights.extra_cite_penalty = 0.25
+env.taskset.task.weights.length_soft_chars = 12000
+env.taskset.task.weights.length_penalty = 0.1
+env.taskset.task.weights.failure_reward = -1.5
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+[orchestrator.eval]
+interval = 10
+
+[orchestrator.eval.sampling]
+temperature = 0.0
+max_completion_tokens = 3072
+# Eval episodes go through plain /v1/chat/completions (not the renderer/token path train uses), so vLLM's own
+# inkling2 tool parser must see the tool-call special tokens. vLLM strips them per request by default
+# (override_generation_config does not reach chat requests): without this every eval answer carried its tool call
+# as text, made 0 tool calls and scored ~0.06 (smoke run 2026-12-04, scope-harness-smoke3).
+skip_special_tokens = false
+# Do not set reasoning_effort here: vLLM's chat endpoint accepts only low/medium/high and rejects "none" with a 422
+# (every eval episode failed in scope-harness-smoke4). Left unset, the model answered without thinking, as trained.
+
+# Dev: climb cases the SFT adapter never trained on (its SFT validation rows), 100 over 23 apps.
+[[orchestrator.eval.source]]
+name = "scope-harness-dev"
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "dev"
+env.taskset.workspace = "/workspace/workspace"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+# Held-out: the final test, 773 cases over 23 apps, greedy. Never a train source.
+[[orchestrator.eval.source]]
+name = "scope-harness-holdout"
+interval = 50
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "holdout"
+env.taskset.allow_holdout = true
+env.taskset.workspace = "/workspace/workspace"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+[trainer.model]
+# FP32 masters, AdamW states and gradients of the adapter in CPU RAM; the frozen base stays on the GPU.
+offload = "full"
+# From recipes/inkling-2-small/rl.toml: compiled flex attention hits the saved-tensor tracker assertion under
+# activation offloading.
+ac_offloading = "None"
+fused_lm_head_token_chunk_size = 1024
+
+# The frozen base experts in FP8, matching the engines' fp8_per_block (see the header).
+[trainer.model.moe.compute]
+type = "deepgemm_fp8"
+
+# LoRA on attention q/k/v/o and the routed experts of all 24 layers, as the Scope SFT adapter and scope-all-lora-v1.
+# vLLM's Inkling has no LoRA support, so each weight sync sends the full weights with the adapter merged in.
+[trainer.model.lora]
+rank = 16
+alpha = 32
+merge_for_broadcast = true
+
+[trainer.data]
+pad_to_seq_len = true
+
+[trainer.optim]
+lr = 1e-5
+
+[ckpt]
+# Every 25 steps: pick the checkpoint with the best dev reward, not the last one (overfitting shows on dev first).
+interval = 25
+
+[orchestrator.renderer]
+name = "inkling-2"
+# The Scope adapter was trained with thinking off.
+reasoning_effort = "none"
+
+[inference.vllm]
+max_model_len = 16384
+dtype = "bfloat16"
+quantization = "fp8_per_block"
+# Smoke run 2026-12-04: with FP8 experts the weights take 25.8 GiB; at 0.93 the KV cache got 98.46 GiB and a
+# 16,384-token request needs 99.04 GiB, so vLLM refused to start. 0.94 adds ~1.4 GiB of KV and still leaves ~8 GiB
+# of the GPU free for the per-layer requantization during weight updates.
+gpu_memory_utilization = 0.94
+enable_prefix_caching = true
+block_size = 128
+reasoning_parser = "inkling2"
+# The model calls tools in this env: vLLM must parse Inkling's tool-call tokens.
+tool_call_parser = "inkling2"
+override_generation_config = { skip_special_tokens = false }

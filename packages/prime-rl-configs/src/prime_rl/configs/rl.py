@@ -463,12 +463,18 @@ class RLConfig(BaseConfig):
         trainer cannot rejoin an in-memory transfer group).
         """
         retain = self.trainer.rollout_transport.retain
+        lora = self.trainer.model.lora
+        adapter_broadcast = lora is not None and not lora.merge_for_broadcast
         if self.weight_broadcast is None:
-            if self.trainer.model.lora is not None or self.inference is None or retain:
+            if adapter_broadcast or self.inference is None or retain:
                 self.weight_broadcast = FileSystemWeightBroadcastConfig()
             else:
                 self.weight_broadcast = NCCLWeightBroadcastConfig()
-        if self.weight_broadcast.type != "filesystem" and self.trainer.model.lora is not None:
+        if lora is not None and lora.merge_for_broadcast and self.weight_broadcast.type != "nccl":
+            raise ValueError(
+                "trainer.model.lora.merge_for_broadcast sends merged weights over NCCL: use the nccl weight broadcast"
+            )
+        if self.weight_broadcast.type != "filesystem" and adapter_broadcast:
             raise ValueError(
                 "LoRA requires weight_broadcast.type = 'filesystem': vLLM loads adapters only from a "
                 "PEFT-shaped directory on disk (LoRAModel.from_local_checkpoint) - in-memory transports "
@@ -536,7 +542,8 @@ class RLConfig(BaseConfig):
 
     @model_validator(mode="after")
     def auto_setup_lora(self):
-        if self.trainer.model.lora is not None:
+        # Merged broadcasts serve plain weights: the engines need no vLLM LoRA.
+        if self.trainer.model.lora is not None and not self.trainer.model.lora.merge_for_broadcast:
             if self.inference is not None:
                 self.inference.vllm.enable_lora = True
                 self.inference.vllm.max_lora_rank = self.trainer.model.lora.rank

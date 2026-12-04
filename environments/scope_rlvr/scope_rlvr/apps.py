@@ -82,8 +82,14 @@ class App:
         self.evaluate = mod("evaluate")
 
 
-        self.instructions: str = agent.INSTRUCTIONS
-        self.user_prompt = agent.user_prompt
+        # Where the system prompt and user prompt live differs by app: INSTRUCTIONS or load_instructions()
+        # (appeal-letter-composer, cdi-gaps, p2p-review-router); agent.user_prompt or finalize.user_prompt
+        # (primary-dx-check, records-request-packet, um-denial-precheck). Checked against the SFT rows' system/user
+        # messages for all 27 apps that have teacher rows: identical.
+        self.instructions: str = (
+            agent.INSTRUCTIONS if hasattr(agent, "INSTRUCTIONS") else agent.load_instructions()
+        )
+        self.user_prompt = getattr(agent, "user_prompt", None) or mod("finalize").user_prompt
 
         self.output_model = mod("schema").OutputModel
         self.finalize = mod("finalize").finalize

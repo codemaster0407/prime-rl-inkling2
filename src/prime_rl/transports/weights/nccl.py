@@ -10,6 +10,7 @@ from torch.distributed.tensor import DTensor, Replicate, Shard
 from vllm.distributed.device_communicators.pynccl import PyNcclCommunicator
 
 from prime_rl.configs.shared import NCCLWeightBroadcastConfig
+from prime_rl.trainer.lora import lora_scaling, merge_lora_into_state_dict
 from prime_rl.trainer.models import PreTrainedModelPrimeRL
 from prime_rl.trainer.utils import get_world
 from prime_rl.trainer.vlm import get_layer_prefix
@@ -195,9 +196,14 @@ class NCCLBroadcaster:
 
         self.logger.debug(f"Broadcasting {num_state_dict_to_send} layer state dicts")
         keep_in_fp32 = getattr(model, "keep_in_fp32_for_weight_transfer", None)
+        # A LoRA model is sent merged (lora.merge_for_broadcast): the engines get plain full weights, so they need no
+        # LoRA support of their own.
+        scaling = lora_scaling(model)
         for layer_id, layer_state_dict in filter_state_dict_by_layers(state_dict, num_layers, layer_prefix):
             chunked_weights = {key: layer_state_dict.pop(key) for key in chunked_ops if key in layer_state_dict}
             layer_state_dict = resolve_dtensors(layer_state_dict, keep_in_fp32, self.dtype)
+            if scaling is not None:
+                layer_state_dict = merge_lora_into_state_dict(layer_state_dict, scaling)
             layer_state_dict = preprocess_layer_checkpoint(model, layer_state_dict, layer_id)
             if self.world.is_master:
                 broadcast_state_dict(layer_state_dict, self.communicator)

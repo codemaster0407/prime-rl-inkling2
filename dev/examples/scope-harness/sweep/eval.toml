@@ -1,0 +1,34 @@
+# Pass-rate sweep over the train split: 8 rollouts per case at the RL run's train sampling (temperature 1.0, 3,072
+# tokens per turn), on the RL start model. dev/examples/scope-harness/sweep/keep_ids.py then keeps the cases with
+# 0 < pass rate < 1 (groups that can produce a GRPO signal) and writes the ids_file rl.toml trains on.
+#   CUDA_VISIBLE_DEVICES=0,1 uv run inference @ dev/examples/scope-harness/sweep/inference.toml --router None
+#   uv run eval @ dev/examples/scope-harness/sweep/eval.toml --run.name scope-harness-sweep --no-monitors.prime
+mode = "eval"
+model = "/workspace/models/Inkling-2-Mini-scope-narrated-v1"
+group_size = 8
+
+# Adapt in-flight episodes to the engines' load (the server exposes vLLM /metrics); the RL run held ~300 on one GPU.
+[concurrency]
+min_inflight = 64
+max_inflight = 512
+
+[client]
+base_url = "http://localhost:8000/v1"
+
+[sampling]
+temperature = 1.0
+max_completion_tokens = 3072
+# Thinking off, as the RL renderer (reasoning_effort = "none"); vLLM's chat endpoint rejects a top-level "none".
+extra_body = { chat_template_kwargs = { reasoning_effort = "none" } }
+# Keep the tool-call special tokens so vLLM's inkling2 tool parser finds the calls (see rl.toml eval sampling).
+skip_special_tokens = false
+
+[[source]]
+name = "scope-harness-train"
+env.taskset.id = "scope-harness"
+env.taskset.app = "all"
+env.taskset.split = "train"
+env.taskset.workspace = "/workspace/workspace"
+env.taskset.task.max_turns = 16
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"

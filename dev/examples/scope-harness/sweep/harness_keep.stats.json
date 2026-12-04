@@ -1,0 +1,8051 @@
+{
+ "run_dir": "outputs/scope-harness-sweep-train",
+ "min_rollouts": 6,
+ "criterion": "reward",
+ "min_reward_range": 0.02,
+ "cases": {
+  "ag-intake-classifier#AG-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9988875,
+   "reward_range": 0.008900000000000019
+  },
+  "ag-intake-classifier#AG-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8375,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5683333333333334,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.57,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AG-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9966666666666667,
+   "reward_range": 0.026666666666666727
+  },
+  "ag-intake-classifier#AG-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6672208333333334,
+   "reward_range": 0.7355333333333334
+  },
+  "ag-intake-classifier#AG-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AG-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9158333333333333,
+   "reward_range": 0.6733333333333333
+  },
+  "ag-intake-classifier#AGV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6990625,
+   "reward_range": 0.6141666666666667
+  },
+  "ag-intake-classifier#AGV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6016666666666667,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6238875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.747775,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9641666666666666,
+   "reward_range": 0.2866666666666666
+  },
+  "ag-intake-classifier#AGV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6575,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.30166666666666664,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6658333333333333,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.5533333333333333,
+   "reward_range": 0.6066666666666667
+  },
+  "ag-intake-classifier#AGV-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6356208333333333,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "ag-intake-classifier#AGV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "ag-intake-classifier#AGV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.57,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "appeal-letter-composer#ALV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.7450979166666666,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9660958333333333,
+   "reward_range": 0.2385666666666667
+  },
+  "appeal-letter-composer#ALV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6339833333333333,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.3509,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.450575,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5759833333333333,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.7451,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6964916666666666,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.611525,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.4983666666666666,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.47099583333333334,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6634,
+   "reward_range": 0.0
+  },
+  "appeal-letter-composer#ALV-51": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.707925,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#ALV-52": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5968083333333334,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#ALV-53": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.428925,
+   "reward_range": 0.5980333333333333
+  },
+  "appeal-letter-composer#ALV-54": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.25,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9129875000000001,
+   "reward_range": 0.2320333333333333
+  },
+  "appeal-letter-composer#AP-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6678958333333332,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.7451,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5629083333333333,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.34443680555555556,
+   "reward_range": 0.8071999999999999
+  },
+  "appeal-letter-composer#AP-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8549791666666666,
+   "reward_range": 0.2320333333333333
+  },
+  "appeal-letter-composer#AP-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9419916666666667,
+   "reward_range": 0.24509999999999998
+  },
+  "appeal-letter-composer#AP-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.32639166666666664,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6870916666666667,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8692833333333333,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.38071666666666665,
+   "reward_range": 0.7614333333333333
+  },
+  "appeal-letter-composer#AP-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.4452625,
+   "reward_range": 0.9934666666666666
+  },
+  "appeal-letter-composer#AP-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6536,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.375,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "appeal-letter-composer#AP-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.24836666666666665,
+   "reward_range": 0.9934666666666666
+  },
+  "auth-to-approval#AA-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8350625,
+   "reward_range": 0.9928333333333333
+  },
+  "auth-to-approval#AA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AA-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9304583333333334,
+   "reward_range": 0.19036666666666668
+  },
+  "auth-to-approval#AA-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8681083333333334,
+   "reward_range": 0.9946666666666667
+  },
+  "auth-to-approval#AA-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AA-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8309083333333334,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AA-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8833333333333333,
+   "reward_range": 0.2466666666666668
+  },
+  "auth-to-approval#AA-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AA-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AA-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8623125,
+   "reward_range": 0.9855
+  },
+  "auth-to-approval#AA-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAH9-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9986666666666667,
+   "reward_range": 0.005333333333333301
+  },
+  "auth-to-approval#AAH9-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAH9-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9289166666666667,
+   "reward_range": 0.1796000000000001
+  },
+  "auth-to-approval#AAH9-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9416000000000001,
+   "reward_range": 0.2360000000000001
+  },
+  "auth-to-approval#AAH9-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7281416666666667,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAH9-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9333125,
+   "reward_range": 0.17486666666666661
+  },
+  "auth-to-approval#AAH9-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.9077875,
+   "reward_range": 0.1819333333333334
+  },
+  "auth-to-approval#AAH9-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9383291666666667,
+   "reward_range": 0.2289
+  },
+  "auth-to-approval#AAH9-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.18235833333333334,
+   "reward_range": 0.9946666666666667
+  },
+  "auth-to-approval#AAH9-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6851833333333334,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAH9-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.942775,
+   "reward_range": 0.2289
+  },
+  "auth-to-approval#AAH9-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9551708333333333,
+   "reward_range": 0.17486666666666661
+  },
+  "auth-to-approval#AAH9-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9866666666666667,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAH9-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9019041666666666,
+   "reward_range": 0.6028666666666667
+  },
+  "auth-to-approval#AAV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9993333333333333,
+   "reward_range": 0.005333333333333301
+  },
+  "auth-to-approval#AAV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9782791666666667,
+   "reward_range": 0.17376666666666674
+  },
+  "auth-to-approval#AAV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7304291666666667,
+   "reward_range": 0.3832666666666667
+  },
+  "auth-to-approval#AAV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5682666666666667,
+   "reward_range": 0.5574333333333332
+  },
+  "auth-to-approval#AAV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8873708333333333,
+   "reward_range": 0.18376666666666663
+  },
+  "auth-to-approval#AAV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9168583333333334,
+   "reward_range": 0.6028666666666667
+  },
+  "auth-to-approval#AAV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9946666666666667,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9344250000000001,
+   "reward_range": 0.17486666666666661
+  },
+  "auth-to-approval#AAV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.7869666666666667,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.8516666666666667,
+   "reward_range": 0.18000000000000005
+  },
+  "auth-to-approval#AAV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9512958333333333,
+   "reward_range": 0.19036666666666668
+  },
+  "auth-to-approval#AAV-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6159375,
+   "reward_range": 0.9855
+  },
+  "auth-to-approval#AAV-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.7788166666666667,
+   "reward_range": 0.9979333333333334
+  },
+  "auth-to-approval#AAV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8195583333333333,
+   "reward_range": 0.5426666666666666
+  },
+  "auth-to-approval#AAV-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8394041666666667,
+   "reward_range": 0.1943666666666667
+  },
+  "auth-to-approval#AAV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9966666666666667,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6619666666666667,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9552416666666667,
+   "reward_range": 0.17636666666666667
+  },
+  "auth-to-approval#AAV-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8588458333333333,
+   "reward_range": 0.5518333333333334
+  },
+  "auth-to-approval#AAV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.9105166666666666,
+   "reward_range": 0.19126666666666658
+  },
+  "auth-to-approval#AAV-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8048875,
+   "reward_range": 0.5254000000000001
+  },
+  "auth-to-approval#AAV-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.47330000000000005,
+   "reward_range": 0.8290666666666667
+  },
+  "auth-to-approval#AAV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9783333333333333,
+   "reward_range": 0.17333333333333334
+  },
+  "auth-to-approval#AAV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5324375,
+   "reward_range": 0.9979333333333334
+  },
+  "auth-to-approval#AAW-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9966666666666667,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.4748833333333333,
+   "reward_range": 0.9946666666666667
+  },
+  "auth-to-approval#AAW-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.6412708333333333,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9317875,
+   "reward_range": 0.18190000000000006
+  },
+  "auth-to-approval#AAW-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9566666666666667,
+   "reward_range": 0.17333333333333334
+  },
+  "auth-to-approval#AAW-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8743333333333333,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9467166666666667,
+   "reward_range": 0.1748666666666665
+  },
+  "auth-to-approval#AAW-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5145958333333334,
+   "reward_range": 0.8251333333333334
+  },
+  "auth-to-approval#AAW-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9966666666666667,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8375166666666667,
+   "reward_range": 0.17959999999999987
+  },
+  "auth-to-approval#AAW-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "auth-to-approval#AAW-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.8275416666666666,
+   "reward_range": 0.004633333333333378
+  },
+  "auth-to-approval#AAW-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8920291666666667,
+   "reward_range": 0.1768333333333333
+  },
+  "auth-to-approval#AAW-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8401625,
+   "reward_range": 0.5538333333333334
+  },
+  "auth-to-approval#AAW-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "auth-to-approval#AAW-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9977791666666667,
+   "reward_range": 0.01776666666666671
+  },
+  "auth-to-approval#AAW-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.935,
+   "reward_range": 0.17333333333333334
+  },
+  "auth-to-approval#AAW-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9434541666666667,
+   "reward_range": 0.4523666666666667
+  },
+  "cdi-gaps#CD-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8184541666666667,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CD-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CD-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.940475,
+   "reward_range": 0.2381000000000001
+  },
+  "cdi-gaps#CD-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CD-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6369083333333333,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CD-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8869083333333333,
+   "reward_range": 0.4523666666666667
+  },
+  "cdi-gaps#CD-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CD-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.35416250000000005,
+   "reward_range": 0.7381
+  },
+  "cdi-gaps#CDV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7976166666666666,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9434541666666667,
+   "reward_range": 0.4523666666666667
+  },
+  "cdi-gaps#CDV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.2619,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5386875,
+   "reward_range": 0.7381
+  },
+  "cdi-gaps#CDV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8869083333333333,
+   "reward_range": 0.4523666666666667
+  },
+  "cdi-gaps#CDV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5476333333333333,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9732125,
+   "reward_range": 0.21430000000000005
+  },
+  "cdi-gaps#CDV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9613083333333333,
+   "reward_range": 0.3095333333333333
+  },
+  "cdi-gaps#CDV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-51": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-53": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-55": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8303583333333333,
+   "reward_range": 1.0
+  },
+  "cdi-gaps#CDV-56": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-57": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9613083333333333,
+   "reward_range": 0.3095333333333333
+  },
+  "cdi-gaps#CDV-58": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9613083333333333,
+   "reward_range": 0.3095333333333333
+  },
+  "cdi-gaps#CDV-59": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-60": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-61": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "cdi-gaps#CDV-62": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8244041666666667,
+   "reward_range": 1.0
+  },
+  "charge-capture-recon#CC-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9027791666666667,
+   "reward_range": 0.5
+  },
+  "charge-capture-recon#CC-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9236125,
+   "reward_range": 0.6111
+  },
+  "charge-capture-recon#CC-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "charge-capture-recon#CC-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9479166666666666,
+   "reward_range": 0.41666666666666663
+  },
+  "charge-capture-recon#CC-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CC-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96875,
+   "reward_range": 0.25
+  },
+  "charge-capture-recon#CCB-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8291666666666666,
+   "reward_range": 0.5
+  },
+  "charge-capture-recon#CCB-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "charge-capture-recon#CCB-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.775,
+   "reward_range": 1.0
+  },
+  "charge-capture-recon#CCB-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9479166666666666,
+   "reward_range": 0.41666666666666663
+  },
+  "charge-capture-recon#CCB-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-capture-recon#CCB-42": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652791666666667,
+   "reward_range": 0.2777666666666666
+  },
+  "charge-capture-recon#CCB-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7222333333333334,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7222333333333334,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7708375000000001,
+   "reward_range": 1.0
+  },
+  "charge-validation#CV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.2708333333333333,
+   "reward_range": 0.8333333333333334
+  },
+  "charge-validation#CV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652791666666667,
+   "reward_range": 0.2777666666666666
+  },
+  "charge-validation#CVV-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652791666666667,
+   "reward_range": 0.2777666666666666
+  },
+  "charge-validation#CVV-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6319541666666667,
+   "reward_range": 0.7222333333333334
+  },
+  "charge-validation#CVV-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8958333333333334,
+   "reward_range": 0.8333333333333334
+  },
+  "charge-validation#CVV-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-022": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-023": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "charge-validation#CVV-024": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9513875,
+   "reward_range": 0.3889
+  },
+  "chart-member-match#CMM-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMM-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9280333333333334,
+   "reward_range": 0.2878666666666666
+  },
+  "chart-member-match#CMM-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMM-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMM-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8291666666666666,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-43": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-45": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-48": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-50": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "chart-member-match#CMV-54": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-55": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "chart-member-match#CMV-59": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CA-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5625,
+   "reward_range": 0.5
+  },
+  "coding-audit#CA-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9375,
+   "reward_range": 0.5
+  },
+  "coding-audit#CA-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6666666666666666,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CA-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.65625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.625,
+   "reward_range": 0.5
+  },
+  "coding-audit#CA-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CA-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CA-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CA-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CA-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9375,
+   "reward_range": 0.5
+  },
+  "coding-audit#CAB-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.25,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8958333333333334,
+   "reward_range": 0.8333333333333334
+  },
+  "coding-audit#CAB-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96875,
+   "reward_range": 0.25
+  },
+  "coding-audit#CAB-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5833333333333334,
+   "reward_range": 0.8333333333333334
+  },
+  "coding-audit#CAB-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6875,
+   "reward_range": 0.8333333333333334
+  },
+  "coding-audit#CAB-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5833333333333334,
+   "reward_range": 0.5
+  },
+  "coding-audit#CAB-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.84375,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.16666666666666666,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "coding-audit#CAB-41": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "coding-audit#CAB-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "coding-audit#CAB-45": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6319541666666667,
+   "reward_range": 0.7222333333333334
+  },
+  "denial-notice-compliance#DNC-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9659455128205128,
+   "reward_range": 0.26923076923076916
+  },
+  "denial-notice-compliance#DNC-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.12441724941724941,
+   "reward_range": 0.9953379953379953
+  },
+  "denial-notice-compliance#DNC-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7119391025641025,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNC-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9975071225071226,
+   "reward_range": 0.002849002849002802
+  },
+  "denial-notice-compliance#DNC-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.749599358974359,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNC-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.7482517482517482,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNC-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7582905982905983,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNC-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9943019943019943,
+   "reward_range": 0.0
+  },
+  "denial-notice-compliance#DNC-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.973468660968661,
+   "reward_range": 0.1951566951566951
+  },
+  "denial-notice-compliance#DNC-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8164529914529914,
+   "reward_range": 0.22051282051282062
+  },
+  "denial-notice-compliance#DNC-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8671652421652422,
+   "reward_range": 0.24643874643874641
+  },
+  "denial-notice-compliance#DNC-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9985754985754987,
+   "reward_range": 0.002849002849002802
+  },
+  "denial-notice-compliance#DNCV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9967948717948718,
+   "reward_range": 0.005698005698005715
+  },
+  "denial-notice-compliance#DNCV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9982193732193733,
+   "reward_range": 0.002849002849002802
+  },
+  "denial-notice-compliance#DNCV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9967948717948718,
+   "reward_range": 0.0
+  },
+  "denial-notice-compliance#DNCV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9932336182336182,
+   "reward_range": 0.002849002849002802
+  },
+  "denial-notice-compliance#DNCV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9971509971509972,
+   "reward_range": 0.005698005698005715
+  },
+  "denial-notice-compliance#DNCV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9975071225071226,
+   "reward_range": 0.005698005698005715
+  },
+  "denial-notice-compliance#DNCV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8477564102564104,
+   "reward_range": 0.9971509971509972
+  },
+  "denial-notice-compliance#DNCV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.7548076923076924,
+   "reward_range": 0.31794871794871804
+  },
+  "denial-notice-compliance#DNCV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9971955128205128,
+   "reward_range": 0.0064102564102563875
+  },
+  "denial-notice-compliance#DNCV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8076923076923077,
+   "reward_range": 0.9971509971509972
+  },
+  "denial-notice-compliance#DNCV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6246438746438746,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNCV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5875,
+   "reward_range": 0.8025641025641027
+  },
+  "denial-notice-compliance#DNCV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6830484330484331,
+   "reward_range": 0.9971509971509972
+  },
+  "denial-notice-compliance#DNCV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9989316239316239,
+   "reward_range": 0.002849002849002802
+  },
+  "denial-notice-compliance#DNCV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9619755244755245,
+   "reward_range": 0.26923076923076916
+  },
+  "denial-notice-compliance#DNCV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9961538461538462,
+   "reward_range": 0.002564102564102555
+  },
+  "denial-notice-compliance#DNCV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9720441595441596,
+   "reward_range": 0.1923076923076923
+  },
+  "denial-notice-compliance#DNCV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9667022792022792,
+   "reward_range": 0.2435897435897436
+  },
+  "denial-notice-compliance#DNCV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8425788954635107,
+   "reward_range": 0.9980276134122287
+  },
+  "denial-notice-compliance#DNCV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6244172494172494,
+   "reward_range": 1.0
+  },
+  "denial-notice-compliance#DNCV-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9971153846153846,
+   "reward_range": 0.002564102564102555
+  },
+  "denial-notice-compliance#DNCV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8605769230769231,
+   "reward_range": 0.9843304843304844
+  },
+  "denial-notice-compliance#DNCV-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.997086247086247,
+   "reward_range": 0.002331002331002363
+  },
+  "denial-notice-compliance#DNCV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9975071225071226,
+   "reward_range": 0.005698005698005715
+  },
+  "denial-notice-compliance#DNCV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9724358974358974,
+   "reward_range": 0.19487179487179473
+  },
+  "denial-notice-compliance#DNCV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.2565,
+   "reward_range": 0.29333333333333333
+  },
+  "denial-notice-compliance#DNCV-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9914529914529915,
+   "reward_range": 0.0
+  },
+  "denial-notice-compliance#DNCV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.32069088319088324,
+   "reward_range": 0.9843304843304844
+  },
+  "denial-notice-compliance#DNCV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8075142450142451,
+   "reward_range": 0.9786324786324787
+  },
+  "denial-triage#DT-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DT-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9951000000000001,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DT-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9889,
+   "reward_range": 0.0
+  },
+  "denial-triage#DT-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.4222166666666667,
+   "reward_range": 0.6777666666666667
+  },
+  "denial-triage#DT-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9007333333333334,
+   "reward_range": 0.3431333333333333
+  },
+  "denial-triage#DT-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625083333333333,
+   "reward_range": 0.2111333333333334
+  },
+  "denial-triage#DT-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9718125,
+   "reward_range": 0.22549999999999992
+  },
+  "denial-triage#DT-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DT-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.08196250000000001,
+   "reward_range": 0.6557000000000001
+  },
+  "denial-triage#DT-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "denial-triage#DT-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.991675,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DT-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DT-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.996325,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DT-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8735208333333333,
+   "reward_range": 0.2023666666666667
+  },
+  "denial-triage#DTV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9914250000000001,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DTV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9951000000000001,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DTV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9889,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9166666666666666,
+   "reward_range": 0.6555666666666666
+  },
+  "denial-triage#DTV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8026875000000001,
+   "reward_range": 0.22549999999999992
+  },
+  "denial-triage#DTV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8468125,
+   "reward_range": 1.0
+  },
+  "denial-triage#DTV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.998775,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DTV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.12472499999999999,
+   "reward_range": 0.9977999999999999
+  },
+  "denial-triage#DTV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7666666666666666,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9347291666666666,
+   "reward_range": 0.24443333333333328
+  },
+  "denial-triage#DTV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9562583333333333,
+   "reward_range": 0.2721999999999999
+  },
+  "denial-triage#DTV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9902875,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DTV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9951000000000001,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DTV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9986125,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DTV-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9930583333333334,
+   "reward_range": 0.007933333333333348
+  },
+  "denial-triage#DTV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "denial-triage#DTV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9889,
+   "reward_range": 0.0
+  },
+  "denial-triage#DTV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "denial-triage#DTW-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.975,
+   "reward_range": 0.20000000000000007
+  },
+  "denial-triage#DTW-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8888916666666666,
+   "reward_range": 0.6777666666666666
+  },
+  "denial-triage#DTW-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8412333333333334,
+   "reward_range": 0.9885
+  },
+  "denial-triage#DTW-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9313750000000001,
+   "reward_range": 0.3431333333333333
+  },
+  "denial-triage#DTW-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.991675,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DTW-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9902875,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DTW-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8263916666666666,
+   "reward_range": 1.0
+  },
+  "denial-triage#DTW-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9743041666666666,
+   "reward_range": 0.20000000000000007
+  },
+  "denial-triage#DTW-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9880958333333334,
+   "reward_range": 0.017866666666666586
+  },
+  "denial-triage#DTW-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "denial-triage#DTX-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6708291666666667,
+   "reward_range": 0.9889
+  },
+  "denial-triage#DTX-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8690500000000001,
+   "reward_range": 1.0
+  },
+  "denial-triage#DTX-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8664250000000001,
+   "reward_range": 0.9902000000000001
+  },
+  "denial-triage#DTX-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9902875,
+   "reward_range": 0.011099999999999999
+  },
+  "denial-triage#DTX-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.99265,
+   "reward_range": 0.00979999999999992
+  },
+  "denial-triage#DTX-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9923666666666666,
+   "reward_range": 0.011099999999999999
+  },
+  "drug-units-check#DU-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.54355,
+   "reward_range": 0.6212
+  },
+  "drug-units-check#DU-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9889,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DU-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.825,
+   "reward_range": 0.2333333333333334
+  },
+  "drug-units-check#DU-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DU-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DU-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8683791666666667,
+   "reward_range": 0.9924333333333334
+  },
+  "drug-units-check#DUV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8465916666666666,
+   "reward_range": 1.0
+  },
+  "drug-units-check#DUV-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "drug-units-check#DUV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7857,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8125,
+   "reward_range": 1.0
+  },
+  "em-level-check#CE-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9375,
+   "reward_range": 0.5
+  },
+  "em-level-check#CE-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.7083333333333333,
+   "reward_range": 0.33333333333333337
+  },
+  "em-level-check#CE-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9375,
+   "reward_range": 0.5
+  },
+  "em-level-check#CE-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.7147416666666667,
+   "reward_range": 1.0
+  },
+  "em-level-check#CE-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.95,
+   "reward_range": 0.4
+  },
+  "em-level-check#CE-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.3125,
+   "reward_range": 1.0
+  },
+  "em-level-check#CE-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CE-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9375,
+   "reward_range": 0.5
+  },
+  "em-level-check#CEV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9642875,
+   "reward_range": 0.28569999999999995
+  },
+  "em-level-check#CEV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96955,
+   "reward_range": 0.24359999999999993
+  },
+  "em-level-check#CEV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8928625,
+   "reward_range": 0.28569999999999995
+  },
+  "em-level-check#CEV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8333333333333334,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8757583333333333,
+   "reward_range": 0.4091
+  },
+  "em-level-check#CEV-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.25,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.78125,
+   "reward_range": 0.29166666666666663
+  },
+  "em-level-check#CEV-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.575,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-41": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-42": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-43": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9631416666666667,
+   "reward_range": 0.2948666666666666
+  },
+  "em-level-check#CEV-45": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9613083333333333,
+   "reward_range": 0.3095333333333333
+  },
+  "em-level-check#CEV-46": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-47": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-48": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-49": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-50": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-51": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-52": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-53": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.787875,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-54": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "em-level-check#CEV-55": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-level-check#CEV-59": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "em-level-check#CEV-60": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5333333333333333,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9940458333333333,
+   "reward_range": 0.047633333333333305
+  },
+  "em-mdm-scoring#EMB1-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9940458333333333,
+   "reward_range": 0.047633333333333305
+  },
+  "em-mdm-scoring#EMB1-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9166625,
+   "reward_range": 0.3095333333333333
+  },
+  "em-mdm-scoring#EMB1-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8958333333333334,
+   "reward_range": 0.7857
+  },
+  "em-mdm-scoring#EMB1-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6904666666666667,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8660666666666667,
+   "reward_range": 0.4047666666666666
+  },
+  "em-mdm-scoring#EMB1-33": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-42": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9255958333333334,
+   "reward_range": 0.4047666666666666
+  },
+  "em-mdm-scoring#EMB1-45": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7976166666666666,
+   "reward_range": 0.4047666666666666
+  },
+  "em-mdm-scoring#EMB1-49": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7232125,
+   "reward_range": 1.0
+  },
+  "em-mdm-scoring#EMB1-50": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-51": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9940458333333333,
+   "reward_range": 0.047633333333333305
+  },
+  "em-mdm-scoring#EMB1-54": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#EMB1-55": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9761833333333334,
+   "reward_range": 0.047633333333333305
+  },
+  "em-mdm-scoring#MD-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.839275,
+   "reward_range": 1.0
+  },
+  "em-mdm-scoring#MD-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9077375,
+   "reward_range": 0.7381
+  },
+  "em-mdm-scoring#MD-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6845166666666667,
+   "reward_range": 0.3571333333333333
+  },
+  "em-mdm-scoring#MD-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9464166666666667,
+   "reward_range": 0.047599999999999976
+  },
+  "em-mdm-scoring#MD-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8988083333333333,
+   "reward_range": 0.4047666666666666
+  },
+  "em-mdm-scoring#MD-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "em-mdm-scoring#MD-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9940458333333333,
+   "reward_range": 0.047633333333333305
+  },
+  "em-mdm-scoring#MD-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "em-mdm-scoring#MD-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9345208333333334,
+   "reward_range": 0.09523333333333328
+  },
+  "modifier-assignment#MA-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.921875,
+   "reward_range": 0.20833333333333337
+  },
+  "modifier-assignment#MA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5572916666666666,
+   "reward_range": 0.75
+  },
+  "modifier-assignment#MA-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.890625,
+   "reward_range": 0.29166666666666663
+  },
+  "modifier-assignment#MA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6458333333333333,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9416666666666667,
+   "reward_range": 0.2333333333333334
+  },
+  "modifier-assignment#MA-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.775,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "modifier-assignment#MA-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.28125,
+   "reward_range": 0.7916666666666666
+  },
+  "modifier-assignment#MA-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "modifier-assignment#MA-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9166666666666666,
+   "reward_range": 0.33333333333333337
+  },
+  "modifier-assignment#MA-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8912083333333334,
+   "reward_range": 0.31479999999999997
+  },
+  "modifier-assignment#MA-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9739583333333334,
+   "reward_range": 0.20833333333333337
+  },
+  "modifier-assignment#MA-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6428499999999999,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.4732125,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-B1-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8489583333333334,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-B1-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6160666666666667,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-B1-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.84375,
+   "reward_range": 0.375
+  },
+  "modifier-assignment#MA-B1-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7864583333333334,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-B1-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9541666666666666,
+   "reward_range": 0.3666666666666667
+  },
+  "modifier-assignment#MA-B1-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "modifier-assignment#MA-B1-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96955,
+   "reward_range": 0.24359999999999993
+  },
+  "modifier-assignment#MA-B1-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8125,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-B1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-B1-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9759625,
+   "reward_range": 0.19230000000000003
+  },
+  "modifier-assignment#MA-B1-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-H1-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-H1-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7604166666666666,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-H1-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9635416666666666,
+   "reward_range": 0.29166666666666663
+  },
+  "modifier-assignment#MA-H1-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "modifier-assignment#MA-H1-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9541666666666666,
+   "reward_range": 0.3666666666666667
+  },
+  "modifier-assignment#MA-H1-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7916666666666666,
+   "reward_range": 1.0
+  },
+  "modifier-assignment#MA-H1-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652791666666667,
+   "reward_range": 0.2777666666666666
+  },
+  "modifier-assignment#MA-H1-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.870375,
+   "reward_range": 0.31479999999999997
+  },
+  "modifier-assignment#MA-H1-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "modifier-assignment#MA-H1-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96875,
+   "reward_range": 0.25
+  },
+  "modifier-assignment#MA-H1-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7453791666666667,
+   "reward_range": 0.07406666666666661
+  },
+  "modifier-assignment#MA-H1-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.6845208333333334,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8472166666666666,
+   "reward_range": 0.3889
+  },
+  "msdrg-validation#DR-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.25,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9513875,
+   "reward_range": 0.3889
+  },
+  "msdrg-validation#DR-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.20833333333333331,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9583333333333334,
+   "reward_range": 0.33333333333333337
+  },
+  "msdrg-validation#DR-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8333333333333334,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DR-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DR-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6666624999999999,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DRB-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8819416666666666,
+   "reward_range": 0.3889
+  },
+  "msdrg-validation#DRB-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9513875,
+   "reward_range": 0.3889
+  },
+  "msdrg-validation#DRB-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DRB-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8680541666666667,
+   "reward_range": 0.3889
+  },
+  "msdrg-validation#DRB-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DRB-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.3055541666666667,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DRB-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9583333333333334,
+   "reward_range": 0.33333333333333337
+  },
+  "msdrg-validation#DRB-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "msdrg-validation#DRB-42": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "msdrg-validation#DRB-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#P2P-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8738958333333334,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#P2P-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.6447333333333334,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9747791666666666,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#P2P-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#P2P-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#P2P-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8497791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9747791666666666,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#P2P-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8497791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8497791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7247791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5997791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6743375,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#P2P-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9495583333333334,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#PRV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9725874999999999,
+   "reward_range": 0.21930000000000005
+  },
+  "p2p-review-router#PRV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9495583333333334,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#PRV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#PRV-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.820175,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9747791666666666,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#PRV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8991166666666668,
+   "reward_range": 0.20176666666666654
+  },
+  "p2p-review-router#PRV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#PRV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.39911666666666673,
+   "reward_range": 0.7982333333333335
+  },
+  "p2p-review-router#PRV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#PRV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8497791666666666,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "p2p-review-router#PRV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "p2p-review-router#PRV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9609375,
+   "reward_range": 0.3125
+  },
+  "provider-doc-query#PDQ-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8177083333333334,
+   "reward_range": 0.5625
+  },
+  "provider-doc-query#PDQ-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9513875,
+   "reward_range": 0.3889
+  },
+  "provider-doc-query#PDQ-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.9214708333333334,
+   "reward_range": 0.2692333333333333
+  },
+  "provider-doc-query#PDQ-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9609375,
+   "reward_range": 0.3125
+  },
+  "provider-doc-query#PDQ-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9507583333333334,
+   "reward_range": 0.19696666666666662
+  },
+  "provider-doc-query#PDQ-B1-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9765625,
+   "reward_range": 0.1875
+  },
+  "provider-doc-query#PDQ-B1-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9732125,
+   "reward_range": 0.21430000000000005
+  },
+  "provider-doc-query#PDQ-B1-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-B1-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.96875,
+   "reward_range": 0.25
+  },
+  "provider-doc-query#PDQ-B1-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-B1-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "provider-doc-query#PDQ-B1-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-B1-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9348958333333334,
+   "reward_range": 0.5208333333333333
+  },
+  "provider-doc-query#PDQ-H1-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-H1-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "provider-doc-query#PDQ-H1-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9189833333333334,
+   "reward_range": 0.6481333333333332
+  },
+  "provider-doc-query#PDQ-H1-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "provider-doc-query#PDQ-H1-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRP-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.704242361111111,
+   "reward_range": 0.5896333333333332
+  },
+  "records-request-packet#RRP-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.43803749999999997,
+   "reward_range": 0.9975666666666667
+  },
+  "records-request-packet#RRP-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7270291666666666,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5972208333333333,
+   "reward_range": 0.8081
+  },
+  "records-request-packet#RRP-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9957333333333334,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRP-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRP-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9455166666666667,
+   "reward_range": 0.2179333333333333
+  },
+  "records-request-packet#RRP-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8707125,
+   "reward_range": 0.9951
+  },
+  "records-request-packet#RRP-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRP-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8538125,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6114625,
+   "reward_range": 0.8162333333333334
+  },
+  "records-request-packet#RRP-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8520291666666666,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6956833333333333,
+   "reward_range": 0.8105333333333333
+  },
+  "records-request-packet#RRP-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7142041666666668,
+   "reward_range": 0.8162333333333334
+  },
+  "records-request-packet#RRP-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.80395,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.8392041666666668,
+   "reward_range": 0.18376666666666663
+  },
+  "records-request-packet#RRP-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7040583333333333,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRP-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRP-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9358958333333334,
+   "reward_range": 0.26069999999999993
+  },
+  "records-request-packet#RRPV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5980333333333333,
+   "reward_range": 0.7991333333333334
+  },
+  "records-request-packet#RRPV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9770291666666666,
+   "reward_range": 0.18376666666666663
+  },
+  "records-request-packet#RRPV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8374291666666667,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.8745958333333334,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.61075,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-21": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.43635416666666665,
+   "reward_range": 0.4993
+  },
+  "records-request-packet#RRPV-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-31": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-32": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8289208333333333,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-34": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-35": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9727583333333334,
+   "reward_range": 0.2179333333333333
+  },
+  "records-request-packet#RRPV-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPV-38": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.375,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-39": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPV-40": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.97875,
+   "reward_range": 0.16999999999999993
+  },
+  "records-request-packet#RRPW-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.8324333333333334,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.949075,
+   "reward_range": 0.2179333333333333
+  },
+  "records-request-packet#RRPW-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6522375,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9674208333333334,
+   "reward_range": 0.25213333333333343
+  },
+  "records-request-packet#RRPW-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7728416666666666,
+   "reward_range": 0.059833333333333294
+  },
+  "records-request-packet#RRPW-17": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.679275,
+   "reward_range": 0.8276333333333333
+  },
+  "records-request-packet#RRPW-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-20": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.47055833333333336,
+   "reward_range": 0.8043666666666667
+  },
+  "records-request-packet#RRPW-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-27": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9573833333333334,
+   "reward_range": 0.17046666666666666
+  },
+  "records-request-packet#RRPW-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "records-request-packet#RRPW-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "records-request-packet#RRPW-30": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8520291666666666,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9713541666666666,
+   "reward_range": 0.22916666666666663
+  },
+  "scrub-and-learn#SL-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8463541666666666,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.84375,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9661458333333334,
+   "reward_range": 0.27083333333333337
+  },
+  "scrub-and-learn#SL-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9322916666666666,
+   "reward_range": 0.27083333333333337
+  },
+  "scrub-and-learn#SL-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.7604166666666667,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SL-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SL-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SLV-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8463541666666666,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SLV-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.625,
+   "reward_range": 1.0
+  },
+  "scrub-and-learn#SLV-020": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8645833333333333,
+   "reward_range": 0.27083333333333337
+  },
+  "scrub-and-learn#SLV-021": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "scrub-and-learn#SLV-024": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TB-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.5341,
+   "reward_range": 0.7424333333333334
+  },
+  "takeback-defense#TB-002": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5852208333333333,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TB-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TB-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.4943125,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TB-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.12310416666666667,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TB-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TB-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TB-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TB-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.3503791666666667,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TB-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.20454166666666665,
+   "reward_range": 0.8181666666666666
+  },
+  "takeback-defense#TB-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.12310416666666667,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TB-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TB-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.21212083333333334,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.3636416666666667,
+   "reward_range": 0.7424333333333334
+  },
+  "takeback-defense#TBV-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TBV-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.24620833333333333,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.2840916666666667,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.09090833333333333,
+   "reward_range": 0.7272666666666666
+  },
+  "takeback-defense#TBV-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TBV-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TBV-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.125,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TBV-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.2234833333333333,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TBV-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.3125,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5909,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-15": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.08901666666666667,
+   "reward_range": 0.7121333333333334
+  },
+  "takeback-defense#TBV-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.4753791666666667,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TBV-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.6155208333333333,
+   "reward_range": 0.9848333333333333
+  },
+  "takeback-defense#TBV-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "takeback-defense#TBV-23": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.0,
+   "reward_range": 0.0
+  },
+  "takeback-defense#TBV-25": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-C02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8041666666666667,
+   "reward_range": 0.3666666666666667
+  },
+  "transition-flag#TC-C03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.32083333333333336,
+   "reward_range": 0.43333333333333335
+  },
+  "transition-flag#TC-M01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7208333333333333,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-M02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TC-M03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7791666666666667,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-N01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.6041666666666667,
+   "reward_range": 0.7000000000000001
+  },
+  "transition-flag#TC-N02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8958333333333334,
+   "reward_range": 0.29999999999999993
+  },
+  "transition-flag#TC-N03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.7208333333333333,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-N04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.5666666666666667,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-N05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-P01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.925,
+   "reward_range": 0.3666666666666667
+  },
+  "transition-flag#TC-P02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.999825,
+   "reward_range": 0.0013999999999999568
+  },
+  "transition-flag#TC-P03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TC-P04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "transition-flag#TC-P05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.7666666666666666,
+   "reward_range": 0.6333333333333333
+  },
+  "transition-flag#TC-P06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.5625,
+   "reward_range": 0.6333333333333333
+  },
+  "transition-flag#TC-P07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.7375,
+   "reward_range": 0.29999999999999993
+  },
+  "transition-flag#TC-P08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8958333333333334,
+   "reward_range": 0.29999999999999993
+  },
+  "transition-flag#TFB1-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "transition-flag#TFB1-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8375,
+   "reward_range": 1.0
+  },
+  "transition-flag#TFB1-14": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8291666666666666,
+   "reward_range": 1.0
+  },
+  "transition-flag#TFB1-16": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9541666666666666,
+   "reward_range": 0.3666666666666667
+  },
+  "transition-flag#TFB1-18": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.925,
+   "reward_range": 0.29999999999999993
+  },
+  "transition-flag#TFB1-19": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "transition-flag#TFB1-22": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9416666666666667,
+   "reward_range": 0.2333333333333334
+  },
+  "transition-flag#TFB1-24": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-26": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-28": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-29": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-36": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-37": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-41": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-44": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-46": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.5958333333333333,
+   "reward_range": 1.0
+  },
+  "transition-flag#TFB1-47": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9333333333333333,
+   "reward_range": 0.29999999999999993
+  },
+  "transition-flag#TFB1-52": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "transition-flag#TFB1-53": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8833333333333333,
+   "reward_range": 0.6333333333333333
+  },
+  "transition-flag#TFB1-56": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.6541666666666667,
+   "reward_range": 1.0
+  },
+  "um-denial-precheck#B1-COM-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8875000000000001,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B1-COM-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7000000000000001,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-COM-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9305555555555556,
+   "reward_range": 0.2777777777777778
+  },
+  "um-denial-precheck#B1-EXC-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9191176470588235,
+   "reward_range": 0.32352941176470595
+  },
+  "um-denial-precheck#B1-EXC-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-EXC-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9736111111111111,
+   "reward_range": 0.21111111111111114
+  },
+  "um-denial-precheck#B1-EXC-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.5,
+   "reward_mean": 0.8500000000000001,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B1-EXC-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B1-EXC-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-EXC-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-EXC-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7000000000000001,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-EXC-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.875,
+   "reward_range": 0.6111111111111112
+  },
+  "um-denial-precheck#B1-MA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.7291666666666666,
+   "reward_range": 1.0
+  },
+  "um-denial-precheck#B1-MA-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MA-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B1-MA-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.3443627450980392,
+   "reward_range": 0.40196078431372556
+  },
+  "um-denial-precheck#B1-MA-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9416666666666667,
+   "reward_range": 0.2333333333333334
+  },
+  "um-denial-precheck#B1-MCD-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.625,
+   "reward_mean": 0.8166666666666667,
+   "reward_range": 1.0
+  },
+  "um-denial-precheck#B1-MCD-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-09": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-10": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-11": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652777777777778,
+   "reward_range": 0.2777777777777778
+  },
+  "um-denial-precheck#B1-MCD-12": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B1-MCD-13": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.125,
+   "reward_mean": 0.7375,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B2-COM-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-COM-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9742647058823529,
+   "reward_range": 0.20588235294117652
+  },
+  "um-denial-precheck#B2-EXC-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-EXC-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9595588235294118,
+   "reward_range": 0.32352941176470595
+  },
+  "um-denial-precheck#B2-EXC-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652777777777778,
+   "reward_range": 0.2777777777777778
+  },
+  "um-denial-precheck#B2-EXC-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.25,
+   "reward_mean": 0.775,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B2-EXC-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-EXC-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-EXC-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9736111111111111,
+   "reward_range": 0.21111111111111114
+  },
+  "um-denial-precheck#B2-MA-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MA-08": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8075980392156863,
+   "reward_range": 1.0
+  },
+  "um-denial-precheck#B2-MCD-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MCD-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MCD-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "um-denial-precheck#B2-MCD-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MCD-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#B2-MCD-06": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#B2-MCD-07": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.925,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#COM-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#COM-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9888888888888889,
+   "reward_range": 0.0444444444444444
+  },
+  "um-denial-precheck#COM-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9708333333333333,
+   "reward_range": 0.2333333333333334
+  },
+  "um-denial-precheck#COM-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.0,
+   "reward_mean": 0.7000000000000001,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#COM-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9944444444444445,
+   "reward_range": 0.0444444444444444
+  },
+  "um-denial-precheck#EXC-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#EXC-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#EXC-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9652777777777778,
+   "reward_range": 0.2777777777777778
+  },
+  "um-denial-precheck#EXC-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#EXC-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9888888888888889,
+   "reward_range": 0.0444444444444444
+  },
+  "um-denial-precheck#MA-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "um-denial-precheck#MA-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.9625,
+   "reward_range": 0.29999999999999993
+  },
+  "um-denial-precheck#MA-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 0.9944444444444445,
+   "reward_range": 0.0444444444444444
+  },
+  "um-denial-precheck#MA-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8638888888888889,
+   "reward_range": 0.5444444444444445
+  },
+  "um-denial-precheck#MA-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#MCD-01": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#MCD-02": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#MCD-03": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8921568627450981,
+   "reward_range": 0.5392156862745099
+  },
+  "um-denial-precheck#MCD-04": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "um-denial-precheck#MCD-05": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.9111111111111112,
+   "reward_range": 0.29999999999999993
+  },
+  "underpayment-letter#UND-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-006": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "underpayment-letter#UND-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.375,
+   "reward_mean": 0.8674166666666666,
+   "reward_range": 0.2121333333333334
+  },
+  "underpayment-letter#UND-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-012": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UND-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-001": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-003": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-004": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-005": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-007": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-008": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-009": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-010": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-011": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-013": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-014": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-015": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.8484833333333334,
+   "reward_range": 1.0
+  },
+  "underpayment-letter#UNV-016": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.75,
+   "reward_mean": 0.75,
+   "reward_range": 1.0
+  },
+  "underpayment-letter#UNV-017": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-018": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-019": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-021": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-022": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-023": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-024": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-101": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-102": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-103": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 0.875,
+   "reward_mean": 0.875,
+   "reward_range": 1.0
+  },
+  "underpayment-letter#UNV-104": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-105": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  },
+  "underpayment-letter#UNV-106": {
+   "n": 8,
+   "errored": 0,
+   "pass_rate": 1.0,
+   "reward_mean": 1.0,
+   "reward_range": 0.0
+  }
+ }
+}
